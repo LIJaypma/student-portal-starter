@@ -46,14 +46,14 @@
 
 **Рисунок 1 — Вкладка Elements: изменён текст и цвет заголовка**
 
-![Рисунок 1 — Вкладка Elements: изменён текст и цвет заголовка](screenshots/lab1_scr1.png)
+![Рисунок 1 — Вкладка Elements: изменён текст и цвет заголовка](../screenshots/lab1_scr1.png)
 
 **Рисунок 2 — Вкладка Console: вывод команды console.log()**
 
-![Рисунок 2 — Вкладка Console: вывод команды console.log()](screenshots/lab1_scr2.png)
+![Рисунок 2 — Вкладка Console: вывод команды console.log()](../screenshots/lab1_scr2.png)
 
 **Рисунок 3 — Вкладка Network: список загруженных файлов**
 
-![Рисунок 3 — Вкладка Network: список загруженных файлов](screenshots/lab1_scr3.png)
+![Рисунок 3 — Вкладка Network: список загруженных файлов](../screenshots/lab1_scr3.png)
 
 </div>
