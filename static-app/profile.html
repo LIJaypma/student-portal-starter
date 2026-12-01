@@ -10,46 +10,79 @@
   <header class="app-header">
     <div class="app-header__logo">Личный кабинет студента</div>
   </header>
-  
+
   <main class="app-main">
-    <section class="profile-card">
-      <div class="profile-card__avatar">
-        <div class="avatar-placeholder">👤</div>
+    <nav class="tabs">
+      <button class="tab-button is-active" data-target="#tab-profile">Профиль</button>
+      <button class="tab-button" data-target="#tab-grades">Оценки</button>
+      <button class="tab-button" data-target="#tab-contacts">Контакты</button>
+    </nav>
+
+    <section id="tab-profile" class="tab-panel">
+      <div class="profile-card">
+        <div class="profile-card__avatar">
+          <div class="avatar-placeholder">👤</div>
+        </div>
+
+        <div class="profile-card__info">
+          <div class="profile-field">
+            <span class="profile-field__label">ФИО</span>
+            <span class="profile-field__value">Иванов Иван Иванович</span>
+          </div>
+
+          <div class="profile-field">
+            <span class="profile-field__label">Группа</span>
+            <span class="profile-field__value">ИСТ-252т</span>
+          </div>
+
+          <div class="profile-field">
+            <span class="profile-field__label">Курс</span>
+            <span class="profile-field__value">2</span>
+          </div>
+
+          <div class="profile-field">
+            <span class="profile-field__label">Email</span>
+            <span class="profile-field__value">ivanov@example.edu</span>
+          </div>
+
+          <div class="profile-field">
+            <span class="profile-field__label">Телефон</span>
+            <span class="profile-field__value">+7 900 000-00-00</span>
+          </div>
+        </div>
       </div>
-      
-      <div class="profile-card__info">
-        <div class="profile-field">
-          <span class="profile-field__label">ФИО</span>
-          <span class="profile-field__value">Иванов Иван Иванович</span>
-        </div>
-        
-        <div class="profile-field">
-          <span class="profile-field__label">Группа</span>
-          <span class="profile-field__value">ИСТ-201</span>
-        </div>
-        
-        <div class="profile-field">
-          <span class="profile-field__label">Курс</span>
-          <span class="profile-field__value">2</span>
-        </div>
-        
+    </section>
+
+    <section id="tab-grades" class="tab-panel is-hidden">
+      <div class="profile-card">
+        <h2 style="margin: 0 0 16px 0;">Оценки за семестр</h2>
+        <ul id="grades-list" style="list-style: none; padding: 0; margin: 0;"></ul>
+      </div>
+    </section>
+
+    <section id="tab-contacts" class="tab-panel is-hidden">
+      <div class="profile-card">
+        <h2 style="margin: 0 0 16px 0;">Контакты</h2>
         <div class="profile-field">
           <span class="profile-field__label">Email</span>
           <span class="profile-field__value">ivanov@example.edu</span>
         </div>
-        
         <div class="profile-field">
           <span class="profile-field__label">Телефон</span>
           <span class="profile-field__value">+7 900 000-00-00</span>
         </div>
+        <div class="profile-field">
+          <span class="profile-field__label">Telegram</span>
+          <span class="profile-field__value">@ivanov_student</span>
+        </div>
       </div>
     </section>
   </main>
-  
+
   <footer class="app-footer">
     <div>© 2026 «Личный кабинет студента»</div>
   </footer>
-  
+
   <script src="js/app.js" defer></script>
 </body>
 </html>

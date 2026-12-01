@@ -52,8 +52,56 @@ console.log(getGradesBySemester(grades, 3));
 console.log("=== getAverageGrade ===");
 console.log(getAverageGrade(grades));
 
-console.log("=== getAverageGradeBySemester(3) (ДЗ) ===");
+console.log("=== getAverageGradeBySemester(3) ===");
 console.log(getAverageGradeBySemester(grades, 3));
 
-console.log("=== getBestSubject (ДЗ) ===");
+console.log("=== getBestSubject ===");
 console.log(getBestSubject(grades));
+
+const form = document.querySelector(".login-form");
+const message = document.querySelector("#login-message");
+
+if (form) {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const loginInput = document.querySelector("#login");
+    const pwdInput = document.querySelector("#pwd");
+    const login = loginInput.value;
+    const password = pwdInput.value;
+
+    loginInput.classList.remove("input--error");
+    pwdInput.classList.remove("input--error");
+
+    if (login === "") loginInput.classList.add("input--error");
+    if (password === "") pwdInput.classList.add("input--error");
+
+    const resultText = validateLogin(login, password);
+    message.textContent = resultText;
+
+    const isSuccess = login === "ivanov" && password === "student123";
+    message.classList.toggle("message--success", isSuccess);
+    message.classList.toggle("message--error", !isSuccess);
+  });
+}
+
+const tabButtons = document.querySelectorAll(".tab-button");
+const tabPanels = document.querySelectorAll(".tab-panel");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => b.classList.remove("is-active"));
+    tabPanels.forEach((p) => p.classList.add("is-hidden"));
+    btn.classList.add("is-active");
+    document.querySelector(btn.dataset.target).classList.remove("is-hidden");
+  });
+});
+
+const list = document.querySelector("#grades-list");
+if (list) {
+  grades.forEach((g) => {
+    const item = document.createElement("li");
+    item.textContent = `${g.subject} — ${g.grade}`;
+    list.appendChild(item);
+  });
+}

@@ -192,3 +192,67 @@ a {
     font-size: 80px;
   }
 }
+
+#login-message {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+.message--success {
+  color: #00A896;
+  font-weight: bold;
+}
+
+.message--error {
+  color: #D64545;
+  font-weight: bold;
+}
+
+.input--error {
+  border-color: #D64545 !important;
+  background-color: #fff5f5;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  justify-content: center;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--color-text-muted);
+}
+
+.tab-button:hover {
+  background: #f0f4ff;
+}
+
+.tab-button.is-active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.tab-panel.is-hidden {
+  display: none;
+}
+
+#grades-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+#grades-list li:last-child {
+  border-bottom: none;
+}
